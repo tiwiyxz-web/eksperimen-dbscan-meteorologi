@@ -132,18 +132,22 @@ eksperimen-dbscan-meteorologi/
 │   ├── .gitkeep
 │   └── Filedata_Data_Meteorologi.csv
 │
-├── hasil_eksperimen/
+├── hasil eksperimen/
 │   ├── .gitkeep
 │   ├── delta_vs_baseline.csv
 │   ├── evaluasi_per_skenario.csv
 │   ├── evaluasi_per_stasiun.csv
 │   ├── profil_cluster_S3.csv
-│   └── tabel3_contoh_hasil_agregasi.csv
+│   ├── tabel01.csv
+│   ├── tabel02.csv
+│   ├── tabel03.csv
+│   ├── ...
+│   └── tabel14.csv
 │
+├── .gitignore
 ├── Eksperimen_DBSCAN_Agregasi_Temporal_revisi.ipynb
-├── requirements.txt
 ├── README.md
-└── .gitignore
+└── requirements.txt
 ```
 
 ## 6. Dependensi
