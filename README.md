@@ -9,6 +9,8 @@ Anggota:
 2. Rizal Alqadri
 3. Naisya Nabila Pratiwi
 
+---
+
 ## 1. Deskripsi Penelitian
 
 Repositori ini berisi implementasi eksperimen penerapan algoritma Density-Based Spatial Clustering of Applications with Noise (DBSCAN) pada Data Meteorologi DKI Jakarta.
@@ -141,7 +143,16 @@ eksperimen-dbscan-meteorologi/
 │   ├── tabel01.csv
 │   ├── tabel02.csv
 │   ├── tabel03.csv
-│   ├── ...
+│   ├── tabel04.csv
+│   ├── tabel05.csv
+│   ├── tabel06.csv
+│   ├── tabel07.csv
+│   ├── tabel08.csv
+│   ├── tabel09.csv
+│   ├── tabel10.csv
+│   ├── tabel11.csv
+│   ├── tabel12.csv
+│   ├── tabel13.csv
 │   └── tabel14.csv
 │
 ├── .gitignore
@@ -149,6 +160,14 @@ eksperimen-dbscan-meteorologi/
 ├── README.md
 └── requirements.txt
 ```
+
+Keterangan:
+- `data/`: Menyimpan dataset utama yang digunakan dalam penelitian.
+- `hasil eksperimen/`: Menyimpan seluruh file hasil eksperimen, evaluasi, dan tabel pendukung.
+- `Eksperimen_DBSCAN_Agregasi_Temporal_revisi.ipynb`: Notebook yang berisi implementasi seluruh tahapan eksperimen.
+- `README.md`: Dokumentasi penelitian dan panduan penggunaan repositori.
+- `requirements.txt`: Daftar library yang dibutuhkan untuk menjalankan program.
+- `.gitignore`: Mengatur file atau direktori yang tidak disertakan dalam pengelolaan Git.
 
 ## 6. Dependensi
 
@@ -183,7 +202,7 @@ Sebelum menjalankan program, pastikan perangkat telah memiliki:
 
 ### Langkah Menjalankan
 
-**1. Clone repository**
+**1. Clone Repository**
 
 Unduh repositori GitHub menggunakan perintah:
 
@@ -191,19 +210,19 @@ Unduh repositori GitHub menggunakan perintah:
 git clone https://github.com/tiwiyxz-web/eksperimen-dbscan-meteorologi.git
 ```
 
-**2. Masuk ke direktori proyek**
+**2. Masuk ke Direktori Proyek**
 
 ```bash
 cd eksperimen-dbscan-meteorologi
 ```
 
-**3. Instal dependensi**
+**3. Instal Dependensi**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-**4. Siapkan dataset CSV**
+**4. Siapkan Dataset CSV**
 
 Pastikan file dataset `Filedata_Data_Meteorologi.csv` berada di dalam folder `data/` dengan struktur direktori:
 
@@ -211,7 +230,7 @@ Pastikan file dataset `Filedata_Data_Meteorologi.csv` berada di dalam folder `da
 data/Filedata_Data_Meteorologi.csv
 ```
 
-**5. Periksa konfigurasi lokasi dataset**
+**5. Periksa Konfigurasi Lokasi Dataset**
 
 Pastikan konfigurasi `DATA_PATH` pada notebook telah sesuai dengan lokasi dataset yang digunakan.
 
@@ -221,7 +240,15 @@ Jika menggunakan lokasi relatif dari direktori utama repositori, format jalur ya
 DATA_PATH = "data/Filedata_Data_Meteorologi.csv"
 ```
 
-**6. Jalankan Jupyter Notebook**
+**6. Periksa Lokasi Penyimpanan Output**
+
+Pastikan konfigurasi direktori penyimpanan hasil eksperimen pada notebook sesuai dengan folder yang digunakan dalam repositori, yaitu:
+
+```text
+hasil eksperimen/
+```
+
+**7. Jalankan Jupyter Notebook**
 
 Gunakan perintah berikut untuk membuka Jupyter Notebook:
 
@@ -229,46 +256,78 @@ Gunakan perintah berikut untuk membuka Jupyter Notebook:
 jupyter notebook
 ```
 
-**7. Buka file notebook**
+**8. Buka File Notebook**
 
 Pilih file:
 
 `Eksperimen_DBSCAN_Agregasi_Temporal_revisi.ipynb`
 
-**8. Jalankan seluruh cell**
+**9. Jalankan Seluruh Cell**
 
-Jalankan seluruh cell secara berurutan dari awal hingga akhir untuk melakukan pengumpulan dan preprocessing data, agregasi temporal, penerapan DBSCAN, evaluasi hasil clustering, serta menghasilkan file evaluasi secara otomatis.
+Jalankan seluruh cell secara berurutan dari awal hingga akhir untuk melakukan pengumpulan dan preprocessing data, agregasi temporal, penerapan DBSCAN, evaluasi hasil clustering, serta menghasilkan file evaluasi.
 
-Hasil eksperimen akan disimpan di dalam folder `hasil_eksperimen/`.
+Hasil eksperimen disimpan di dalam direktori output yang telah dikonfigurasi pada notebook.
 
 ## 8. Output Penelitian
 
-Hasil eksperimen disimpan secara otomatis dalam folder `hasil_eksperimen/`.
+Hasil eksperimen disimpan dalam folder `hasil eksperimen/` pada repositori GitHub.
 
-File hasil yang dihasilkan meliputi:
+File hasil yang tersedia meliputi:
+
+### A. File Evaluasi Utama
 
 | Nama File | Keterangan |
 |---|---|
-| `tabel3_contoh_hasil_agregasi.csv` | Contoh hasil agregasi temporal |
-| `evaluasi_per_stasiun.csv` | Hasil evaluasi clustering setiap stasiun |
-| `evaluasi_per_skenario.csv` | Perbandingan hasil clustering setiap skenario |
-| `delta_vs_baseline.csv` | Perubahan hasil dibandingkan skenario baseline S0 |
-| `profil_cluster_S3.csv` | Profil cluster pada skenario S3 |
+| `evaluasi_per_skenario.csv` | Menyimpan hasil evaluasi clustering berdasarkan masing-masing skenario agregasi temporal. |
+| `evaluasi_per_stasiun.csv` | Menyimpan hasil evaluasi clustering pada setiap stasiun pengamatan. |
+| `delta_vs_baseline.csv` | Menyimpan perubahan hasil eksperimen dibandingkan dengan skenario baseline S0. |
+| `profil_cluster_S3.csv` | Menyimpan profil cluster yang dihasilkan pada skenario agregasi mingguan S3. |
 
-File tersebut digunakan untuk menganalisis hasil penerapan DBSCAN berdasarkan Silhouette Score, Davies-Bouldin Index, jumlah cluster, persentase noise, dan waktu komputasi.
+### B. File Tabel Hasil Eksperimen
+
+File tabel hasil eksperimen disimpan dalam 14 file CSV, yaitu:
+
+- `tabel01.csv`
+- `tabel02.csv`
+- `tabel03.csv`
+- `tabel04.csv`
+- `tabel05.csv`
+- `tabel06.csv`
+- `tabel07.csv`
+- `tabel08.csv`
+- `tabel09.csv`
+- `tabel10.csv`
+- `tabel11.csv`
+- `tabel12.csv`
+- `tabel13.csv`
+- `tabel14.csv`
+
+File tersebut merupakan kumpulan tabel hasil eksperimen yang digunakan sebagai data pendukung dalam proses pemeriksaan, evaluasi, dan analisis penelitian.
+
+### C. Indikator Evaluasi
+
+Hasil eksperimen digunakan untuk menganalisis beberapa indikator, yaitu:
+
+1. **Silhouette Score:** Mengukur kualitas pemisahan dan kekompakan cluster. Nilai yang lebih tinggi menunjukkan hasil yang lebih baik.
+2. **Davies-Bouldin Index:** Mengukur tingkat kemiripan antarcluster. Nilai yang lebih rendah menunjukkan hasil yang lebih baik.
+3. **Jumlah Cluster:** Menunjukkan banyaknya cluster yang terbentuk dari penerapan DBSCAN.
+4. **Persentase Noise:** Menunjukkan persentase data yang tidak masuk ke dalam cluster.
+5. **Waktu Komputasi:** Mengukur waktu yang dibutuhkan algoritma dalam melakukan proses clustering.
 
 Selain tabel evaluasi, visualisasi hasil eksperimen ditampilkan melalui notebook untuk membantu proses analisis dan perbandingan setiap skenario.
 
 Seluruh file hasil evaluasi tersebut juga disertakan dalam repositori GitHub agar dapat diperiksa dan digunakan sebagai referensi dalam proses analisis penelitian.
 
-## 9. Repository
+## 9. Repository GitHub
 
-**GitHub:**
+Repositori penelitian dapat diakses melalui tautan berikut:
 
 https://github.com/tiwiyxz-web/eksperimen-dbscan-meteorologi
+
+Seluruh kode program, dataset, dokumentasi, dan hasil eksperimen disediakan dalam repositori tersebut untuk mendukung pemeriksaan dan pengembangan penelitian.
 
 ---
 
 **Kelompok 6**
 
-Penelitian ini disusun untuk keperluan akademik dan pembelajaran dalam penerapan data mining menggunakan algoritma DBSCAN pada data meteorologi.
+Penelitian ini disusun untuk keperluan akademik dan pembelajaran dalam penerapan data mining menggunakan algoritma Density-Based Spatial Clustering of Applications with Noise (DBSCAN) pada data meteorologi dengan pendekatan agregasi temporal.
