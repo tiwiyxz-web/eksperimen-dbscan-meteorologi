@@ -1,0 +1,14 @@
+﻿Lokasi (stasiun),Cluster,Kondisi,rain (mm/minggu),hum_air (%),grad
+DKI1 Bundaran HI,C1 dan C2,Kering,"0,01",–,–
+DKI1 Bundaran HI,C0,Berhujan,"35,42",–,–
+DKI2 Kelapa Gading,C0,Kering,–,"64,94","121,02"
+DKI2 Kelapa Gading,C1,Basah,"38,58",–,–
+DKI2 Kelapa Gading,C2,Basah,"52,16",–,–
+DKI3 Jagakarsa,C0,Kering,–,"70,21",–
+DKI3 Jagakarsa,C1,Basah,"78,09","83,27",–
+DKI4 Lubang Buaya,C3,Kering,"0,01","67,72","88,97"
+DKI4 Lubang Buaya,C0,Hujan sedang,"47,40","81,96","74,51"
+DKI4 Lubang Buaya,C1,Basah,"84,82","85,23","68,95"
+DKI4 Lubang Buaya,C4,Basah,"118,22","85,69","68,80"
+DKI5 Kebon Jeruk,C3,Kering,–,"61,05","141,87"
+DKI5 Kebon Jeruk,C0,Basah,"106,41","74,91",–

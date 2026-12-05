@@ -1,0 +1,8 @@
+﻿Temuan audit,Jumlah,Penanganan
+Varian penulisan nama stasiun,20 varian (5 lokasi),Diseragamkan menjadi DKI1–DKI5
+Tanggal tidak valid (31 April 2024),1 baris,Dikeluarkan
+Baris duplikat identik,0 baris,Tidak ada penghapusan
+Baris dengan nilai kosong,"7.318 baris (3,17%)",Complete-case analysis
+"temp_air bernilai sekitar −39,999 °C",20 baris (seluruhnya DKI3),Diubah menjadi nilai hilang
+ff > 100 m/s (Februari 2025),5.272 baris,Diubah menjadi nilai hilang
+"rain = 350,06 mm (1 Februari 2025, DKI3)",1 baris,Diubah menjadi nilai hilang

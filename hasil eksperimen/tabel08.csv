@@ -1,0 +1,5 @@
+﻿Skenario,Simpangan baku rain,Simpangan baku empat fitur lain,Kontribusi rain terhadap kuadrat jarak
+S0,"1,00","1,00",20% per fitur
+S1,"5,08","di bawah 0,6",sekitar 97%
+S2,"6,59","di bawah 0,6",sekitar 99%
+S3,"6,95","di bawah 0,6",sekitar 99%

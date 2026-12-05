@@ -1,0 +1,5 @@
+﻿Skenario,Tingkat agregasi,Keterangan,Acuan jumlah pengamatan,Minimum valid (75%)
+S0,Data tanpa agregasi,Data tanpa penggabungan temporal,–,–
+S1,Harian (1 hari),Penggabungan pengamatan dalam satu hari,48,36
+S2,Tiga harian (3 hari),Penggabungan pengamatan dalam tiga hari,144,108
+S3,Mingguan (7 hari),Penggabungan pengamatan dalam tujuh hari,336,252

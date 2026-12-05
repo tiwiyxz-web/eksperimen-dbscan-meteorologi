@@ -1,0 +1,9 @@
+﻿No.,Variabel,Keterangan,Peran dalam penelitian,Contoh nilai
+1,periode_data,Periode pengamatan (YYYYMM),Informasi temporal,202401
+2,tanggal,Tanggal pengamatan,Informasi temporal,1
+3,stasiun_pengamatan,Identitas stasiun meteorologi,Pemisah pengolahan per stasiun,DKI1 Bundaran HI
+4,grad,Radiasi matahari,Fitur clustering,"0,00"
+5,temp_air,Temperatur udara,Fitur clustering,"27,66"
+6,hum_air,Kelembapan udara,Fitur clustering,"77,01"
+7,ff,Kecepatan angin,Fitur clustering,"0,96"
+8,rain,Curah hujan,Fitur clustering,"0,00"

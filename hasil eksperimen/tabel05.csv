@@ -1,0 +1,9 @@
+﻿Tahap,Sebelum,Sesudah
+a) Penyeragaman stasiun,20 variasi penulisan nama stasiun,5 kategori (DKI1 hingga DKI5)
+b) Pemeriksaan tanggal,"231.175 baris dengan 1 tanggal tidak valid (31 April 2024, DKI1)",231.174 baris dengan seluruh tanggal valid
+c) Pemeriksaan duplikat,231.174 baris,231.174 baris (0 duplikat)
+d) Nilai hilang,"7.318 baris (3,17%) memiliki nilai kosong",Baris tersebut dikeluarkan (hasil akhir bersama tahap e)
+e) Nilai tidak wajar,"temp_air ≈ −39,999 °C (20 baris), ff > 100 m/s (5.272 baris), rain 350,06 mm (1 baris)",Diubah menjadi nilai hilang lalu dikeluarkan sehingga diperoleh 218.693 baris bersih
+f) Pemilihan fitur,8 kolom,5 fitur dan 3 kolom informasi
+g) Transformasi log1p,"Skewness grad 1,80, ff 24,52, rain 18,44","Skewness grad 0,30, ff 2,17, rain 8,46"
+h) Standardisasi,"Rata-rata ± simpangan baku grad 106,01 ± 172,58 dan temp_air 28,65 ± 2,82",Rata-rata 0 dan simpangan baku 1 pada seluruh variabel

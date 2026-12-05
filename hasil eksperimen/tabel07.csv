@@ -1,0 +1,6 @@
+﻿Variabel,Skewness sebelum,Transformasi log1p,Skewness sesudah,Contoh nilai sebelum,Contoh nilai sesudah
+grad,"1,80",Ya,"0,30","0,00","0,00"
+temp_air,"0,35",Tidak,"0,35","27,66","27,66"
+hum_air,"−0,19",Tidak,"−0,19","77,01","77,01"
+ff,"24,52",Ya,"2,17","0,96","0,67"
+rain,"18,44",Ya,"8,46","0,00","0,00"
